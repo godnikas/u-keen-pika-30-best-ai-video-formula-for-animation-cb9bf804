@@ -1,5 +1,7 @@
 // Best AI Video Formula for Animation — Lock Character, Sound & Quality.
 // Writes one compact, repeatable formula (<=1000 chars) to /output/entry.txt.
+// Coordinator revision: the formula's spine is the carry-over rule —
+// freeze seed, ref still, voice and motif; only the action changes.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY = `LOCK-3: one character, one sound, one look.
